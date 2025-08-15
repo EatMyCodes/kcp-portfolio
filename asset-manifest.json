@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kcp-portfolio/static/css/main.d6443603.css",
+    "main.js": "/kcp-portfolio/static/js/main.34699a1e.js",
+    "index.html": "/kcp-portfolio/index.html",
+    "main.d6443603.css.map": "/kcp-portfolio/static/css/main.d6443603.css.map",
+    "main.34699a1e.js.map": "/kcp-portfolio/static/js/main.34699a1e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6443603.css",
+    "static/js/main.34699a1e.js"
+  ]
+}
