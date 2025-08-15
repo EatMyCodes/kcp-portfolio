@@ -1,0 +1,88 @@
+.education {
+  padding: 80px 0;
+}
+
+.education-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.education-item {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.education-item.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.education-icon {
+  width: 60px;
+  height: 60px;
+  background: #2563eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.education-icon i {
+  color: white;
+  font-size: 1.5rem;
+}
+
+.education-details h3 {
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.education-details h4 {
+  color: #2563eb;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.education-date {
+  color: #6b7280;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.education-achievements p {
+  margin-bottom: 0.5rem;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.education-achievements i {
+  color: #fbbf24;
+}
+
+@media (max-width: 768px) {
+  .education {
+    padding: 60px 0;
+  }
+
+  .education-item {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .education-achievements p {
+    justify-content: center;
+  }
+}
